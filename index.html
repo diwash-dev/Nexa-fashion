@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXA — Premium Fashion</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  </head>
+  <body>
+    <!-- Page loader shown on startup -->
+    <div id="loader">
+      <div class="loader-inner">
+        <span class="loader-logo">NEXA</span>
+        <div class="loader-spinner"></div>
+      </div>
+    </div>
+
+    <!-- Scroll to top button -->
+    <button id="backToTop" aria-label="Back to top">
+      <i class="ph ph-arrow-up"></i>
+    </button>
+
+    <!-- Navigation bar -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">NEXA</a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#collection" class="nav-link">Collection</a></li>
+          <li><a href="#categories" class="nav-link">Men</a></li>
+          <li><a href="#categories" class="nav-link">Women</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-icon-btn" aria-label="Search">
+            <i class="ph ph-magnifying-glass"></i>
+          </button>
+          <button class="nav-icon-btn cart-btn" aria-label="Cart">
+            <i class="ph ph-shopping-bag"></i>
+            <span class="cart-count">0</span>
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero banner section -->
+    <section id="hero">
+      <div class="hero-bg">
+        <img
+          src="https://images.pexels.com/photos/532220/pexels-photo-532220.jpeg?auto=compress&cs=tinysrgb&w=1600&h=800&fit=crop"
+          alt="Simple cloth texture"
+          class="hero-img"
+          loading="eager"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Floating elements -->
+      <div class="float-el float-el--1"></div>
+      <div class="float-el float-el--2"></div>
+      <div class="float-el float-el--3"></div>
+
+      <div class="hero-content reveal">
+        <p class="hero-tag">New Collection 2026</p>
+        <h1 class="hero-title">
+          Wear Your<br /><span class="accent">Story.</span>
+        </h1>
+        <p class="hero-desc">
+          Premium fashion crafted for the bold. From Kathmandu streets to global
+          runways — NEXA redefines modern style.
+        </p>
+        <div class="hero-btns">
+          <a href="#collection" class="btn btn-primary"
+            >Shop Now <i class="ph ph-arrow-right"></i
+          ></a>
+          <a href="#about" class="btn btn-ghost">Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Statistics section -->
+    <section id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <h3 class="stat-num" data-target="8500">0</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat-item reveal">
+            <h3 class="stat-num" data-target="320">0</h3>
+            <p>Products Available</p>
+          </div>
+          <div class="stat-item reveal">
+            <h3 class="stat-num" data-target="15">0</h3>
+            <p>Years in Fashion</p>
+          </div>
+          <div class="stat-item reveal">
+            <h3 class="stat-num" data-target="98">0</h3>
+            <p>% Satisfaction Rate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured products -->
+    <section id="collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Handpicked for you</p>
+          <h2 class="section-title">Featured Collection</h2>
+        </div>
+
+        <div class="product-grid">
+          <!-- Card 1 -->
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img
+                src="https://images.pexels.com/photos/1027130/pexels-photo-1027130.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+                alt="Minimal White Tee"
+                loading="lazy"
+              />
+              <div class="product-overlay">
+                <button
+                  class="add-cart-btn"
+                  data-name="Minimal White Tee"
+                  data-price="2499"
+                >
+                  <i class="ph ph-shopping-bag"></i> Add to Cart
+                </button>
+              </div>
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h4>Minimal White Tee</h4>
+              <p class="product-price">Rs. 2,499</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img
+                src="https://images.pexels.com/photos/532221/pexels-photo-532221.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+                alt="Urban Denim Jacket"
+                loading="lazy"
+              />
+              <div class="product-overlay">
+                <button
+                  class="add-cart-btn"
+                  data-name="Urban Denim Jacket"
+                  data-price="7999"
+                >
+                  <i class="ph ph-shopping-bag"></i> Add to Cart
+                </button>
+              </div>
+              <span class="product-badge badge-hot">Hot</span>
+            </div>
+            <div class="product-info">
+              <h4>Urban Denim Jacket</h4>
+              <p class="product-price">Rs. 7,999</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img
+                src="https://images.pexels.com/photos/45982/pexels-photo-45982.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+                alt="Evening Silk Dress"
+                loading="lazy"
+              />
+              <div class="product-overlay">
+                <button
+                  class="add-cart-btn"
+                  data-name="Evening Silk Dress"
+                  data-price="12999"
+                >
+                  <i class="ph ph-shopping-bag"></i> Add to Cart
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h4>Evening Silk Dress</h4>
+              <p class="product-price">Rs. 12,999</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img
+                src="https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+                alt="Street Style Hoodie"
+                loading="lazy"
+              />
+              <div class="product-overlay">
+                <button
+                  class="add-cart-btn"
+                  data-name="Street Style Hoodie"
+                  data-price="5499"
+                >
+                  <i class="ph ph-shopping-bag"></i> Add to Cart
+                </button>
+              </div>
+              <span class="product-badge badge-sale">Sale</span>
+            </div>
+            <div class="product-info">
+              <h4>Street Style Hoodie</h4>
+              <p class="product-price">
+                Rs. 5,499 <s class="old-price">Rs. 7,200</s>
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img
+                src="https://images.pexels.com/photos/532220/pexels-photo-532220.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+                alt="Classic Linen Kurta"
+                loading="lazy"
+              />
+              <div class="product-overlay">
+                <button
+                  class="add-cart-btn"
+                  data-name="Classic Linen Kurta"
+                  data-price="3999"
+                >
+                  <i class="ph ph-shopping-bag"></i> Add to Cart
+                </button>
+              </div>
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <h4>Classic Linen Kurta</h4>
+              <p class="product-price">Rs. 3,999</p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img
+                src="https://images.pexels.com/photos/1027130/pexels-photo-1027130.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+                alt="Traditional Dhaka Shirt"
+                loading="lazy"
+              />
+              <div class="product-overlay">
+                <button
+                  class="add-cart-btn"
+                  data-name="Traditional Dhaka Shirt"
+                  data-price="4599"
+                >
+                  <i class="ph ph-shopping-bag"></i> Add to Cart
+                </button>
+              </div>
+              <span class="product-badge badge-hot">Popular</span>
+            </div>
+            <div class="product-info">
+              <h4>Traditional Dhaka Shirt</h4>
+              <p class="product-price">Rs. 4,599</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-cta reveal">
+          <a href="#" class="btn btn-outline"
+            >View All Products <i class="ph ph-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product categories -->
+    <section id="categories">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Shop by Style</p>
+          <h2 class="section-title">Explore Categories</h2>
+        </div>
+
+        <div class="categories-grid">
+          <div class="cat-card cat-card--large reveal">
+            <img
+              src="https://images.pexels.com/photos/45982/pexels-photo-45982.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
+              alt="Men's Wear"
+              loading="lazy"
+            />
+            <div class="cat-overlay">
+              <h3>Men's Wear</h3>
+              <p>Bold. Sharp. Effortless.</p>
+              <a href="#" class="cat-link"
+                >Explore <i class="ph ph-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="cat-card reveal">
+            <img
+              src="https://images.pexels.com/photos/532221/pexels-photo-532221.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+              alt="Women's Wear"
+              loading="lazy"
+            />
+            <div class="cat-overlay">
+              <h3>Women's Wear</h3>
+              <p>Elegant. Timeless. Fierce.</p>
+              <a href="#" class="cat-link"
+                >Explore <i class="ph ph-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="cat-card reveal">
+            <img
+              src="https://images.pexels.com/photos/1027130/pexels-photo-1027130.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop"
+              alt="Streetwear"
+              loading="lazy"
+            />
+            <div class="cat-overlay">
+              <h3>Streetwear</h3>
+              <p>Urban. Raw. Expressive.</p>
+              <a href="#" class="cat-link"
+                >Explore <i class="ph ph-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="cat-card cat-card--wide reveal">
+            <img
+              src="https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
+              alt="Traditional Nepali Fashion"
+              loading="lazy"
+            />
+            <div class="cat-overlay">
+              <h3>Traditional Nepali Fashion</h3>
+              <p>Rooted in culture. Refined for today.</p>
+              <a href="#" class="cat-link"
+                >Explore <i class="ph ph-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the brand -->
+    <section id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-img-wrap reveal">
+            <img
+              src="https://images.pexels.com/photos/45982/pexels-photo-45982.jpeg?auto=compress&cs=tinysrgb&w=700&h=700&fit=crop"
+              alt="About NEXA"
+              loading="lazy"
+            />
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-content reveal">
+            <p class="section-tag">Our Story</p>
+            <h2 class="section-title">
+              Born in Kathmandu,<br />Worn Worldwide.
+            </h2>
+            <p class="about-text">
+              NEXA was founded in 2010 with a single belief — that fashion
+              should tell a story. Starting from a small studio in kathmandu, we
+              have grown into Nepal's most beloved premium clothing brand,
+              blending contemporary global aesthetics with the rich textile
+              heritage of the Himalayas.
+            </p>
+            <p class="about-text">
+              Every piece we craft reflects our commitment to quality,
+              sustainability, and cultural pride. From handwoven Dhaka fabrics
+              to modern streetwear silhouettes, NEXA bridges the gap between
+              tradition and tomorrow.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <i class="ph ph-leaf"></i>
+                <span>Sustainable Fabrics</span>
+              </div>
+              <div class="about-feature">
+                <i class="ph ph-hands-clapping"></i>
+                <span>Handcrafted Quality</span>
+              </div>
+              <div class="about-feature">
+                <i class="ph ph-globe"></i>
+                <span>Global Shipping</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary"
+              >Discover More <i class="ph ph-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer reviews -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">What People Say</p>
+          <h2 class="section-title">Customer Reviews</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="stars">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+              <i class="ph-fill ph-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "The quality of NEXA's fabrics is unlike anything I've found in
+              Nepal. My Dhaka kurta gets compliments everywhere I go!"
+            </p>
+            <div class="testimonial-author">
+              <img
+                src="https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop"
+                alt="Rajesh Sharma"
+                loading="lazy"
+              />
+              <div>
+                <h5>Rajesh Sharma</h5>
+                <span>Kathmandu, Nepal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal">
+            <div class="stars">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+              <i class="ph-fill ph-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "I ordered the silk dress for a wedding and received so many
+              compliments. NEXA truly understands premium fashion."
+            </p>
+            <div class="testimonial-author">
+              <img
+                src="https://images.pexels.com/photos/532221/pexels-photo-532221.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop"
+                alt="Priya Thapa"
+                loading="lazy"
+              />
+              <div>
+                <h5>Priya Thapa</h5>
+                <span>Kathmandu, Nepal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal">
+            <div class="stars">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+              <i class="ph ph-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Fast delivery, excellent packaging, and the hoodie fits
+              perfectly. NEXA has become my go-to brand for everything."
+            </p>
+            <div class="testimonial-author">
+              <img
+                src="https://images.pexels.com/photos/45982/pexels-photo-45982.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop"
+                alt="Aakash Rai"
+                loading="lazy"
+              />
+              <div>
+                <h5>Aakash Rai</h5>
+                <span>Kathmandu, Nepal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Email signup section -->
+    <section id="newsletter">
+      <div class="container">
+        <div class="newsletter-inner reveal">
+          <div class="newsletter-text">
+            <p class="section-tag">Stay in the Loop</p>
+            <h2>Get Exclusive Drops<br />& Offers First.</h2>
+            <p>
+              Join 8,000+ subscribers who never miss a new collection or sale.
+            </p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="newsletter-input-wrap">
+              <i class="ph ph-envelope"></i>
+              <input
+                type="email"
+                placeholder="Enter your email address"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Subscribe <i class="ph ph-paper-plane-tilt"></i>
+            </button>
+          </form>
+          <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="nav-logo">NEXA</a>
+            <p>
+              Premium fashion crafted in Nepal. Where culture meets couture.
+            </p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"
+                ><i class="ph ph-instagram-logo"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="ph ph-facebook-logo"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="ph ph-twitter-logo"></i
+              ></a>
+              <a href="#" aria-label="Pinterest"
+                ><i class="ph ph-pinterest-logo"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#collection">Collection</a></li>
+              <li><a href="#categories">Categories</a></li>
+              <li><a href="#about">About Us</a></li>
+            </ul>
+          </div>
+
+          
+
+          <div class="footer-col">
+            <h5>Contact Us</h5>
+            <ul class="footer-contact">
+              <li><i class="ph ph-map-pin"></i>Kathmandu, Nepal</li>
+              <li><i class="ph ph-phone"></i> +977 980-000-0000</li>
+              <li><i class="ph ph-envelope"></i> hello@nexa.com.np</li>
+              <li><i class="ph ph-clock"></i> Mon–Sat, 10AM – 7PM</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 NEXA. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cart Toast -->
+    <div id="cartToast" class="cart-toast">
+      <i class="ph ph-check-circle"></i>
+      <span id="cartToastMsg">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
