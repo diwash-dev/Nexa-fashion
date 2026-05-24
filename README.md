@@ -18,15 +18,6 @@ NEXA is a demo e-commerce platform designed for premium fashion brands. The site
 - Lazy loading for images
 - Accessible and semantic HTML
 
-## Project Structure
-
-clothing brand/
-├── index.html      # Main HTML file
-├── style.css       # CSS styles and variables
-├── script.js       # JavaScript functionality
-└── README.md       # Project documentation
-
-
 ## Technologies Used
 
 - **HTML5** — Semantic markup
@@ -45,14 +36,6 @@ clothing brand/
 - **Testimonials** — Customer reviews
 - **Newsletter** — Email signup
 - **Footer** — Quick links and contact info
-
-## Colors
-
-| Name            | Hex     | Usage               |
-| --------------- | ------- | ------------------- |
-| Primary Accent  | #f59e0b | Buttons, highlights |
-| Dark Background | #0f172a | Main background     |
-| Text Muted      | #94a3b8 | Secondary text      |
 
 ## How to Run
 
